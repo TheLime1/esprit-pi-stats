@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-23T16:54:53.167033Z",
-  "total": 455,
+  "generated_at": "2026-11-30T17:50:40.054717Z",
+  "total": 459,
   "repositories": [
     {
       "name": "ESPRIT-PI-3A14-2026-AgriFlow",
@@ -114,6 +114,21 @@
       "stars": 0,
       "url": "https://github.com/AmeniGuesmi-esprit/ESPRIT-PI-4SAE4-2526-Prolance",
       "created_at": "2026-06-07T13:45:20Z"
+    },
+    {
+      "name": "ESPRIT-PI-DEV-2A2-2627-MedLink",
+      "owner": "youssef-khemiri",
+      "contributors": [
+        "youssef-khemiri",
+        "arfakhadija503-byte",
+        "mariemchiboub2007-tech",
+        "Yass25-bm",
+        "tass129",
+        "mariemmarzouk016"
+      ],
+      "stars": 0,
+      "url": "https://github.com/youssef-khemiri/ESPRIT-PI-DEV-2A2-2627-MedLink",
+      "created_at": "2026-11-15T17:49:01Z"
     },
     {
       "name": "ESPRIT-PIDEV-3A10-2526-LAMMA",
@@ -382,9 +397,11 @@
       "owner": "abderralrhman",
       "contributors": [
         "abderralrhman",
+        "mariem882",
         "ssynoo1",
+        "Hisace",
         "haneen2006aw",
-        "Hisace"
+        "ttttt454mm-dev"
       ],
       "stars": 1,
       "url": "https://github.com/abderralrhman/Esprit-PI-2A1-2026-HBFitness",
@@ -401,6 +418,19 @@
       "created_at": "2025-11-11T08:29:36Z"
     },
     {
+      "name": "Esprit-PI-2A10-2026-LifeBridge",
+      "owner": "EyaHadded",
+      "contributors": [
+        "msallouche",
+        "EyaHadded",
+        "lajneffatma2007",
+        "Fattouma87"
+      ],
+      "stars": 0,
+      "url": "https://github.com/EyaHadded/Esprit-PI-2A10-2026-LifeBridge",
+      "created_at": "2026-11-17T20:58:12Z"
+    },
+    {
       "name": "Esprit-PI-2A10-2526-SmartFishingPort",
       "owner": "iness33",
       "contributors": [
@@ -411,11 +441,25 @@
       "created_at": "2026-06-05T20:18:53Z"
     },
     {
+      "name": "Esprit-PI-2A11-AU-ECOAGRI-",
+      "owner": "laithmansour27",
+      "contributors": [
+        "laithmansour27",
+        "ons7vd"
+      ],
+      "stars": 1,
+      "url": "https://github.com/laithmansour27/Esprit-PI-2A11-AU-ECOAGRI-",
+      "created_at": "2026-11-15T11:34:01Z"
+    },
+    {
       "name": "Esprit-PI-2A13-2026-AgriNoVa",
       "owner": "MahdiFakh2006",
       "contributors": [
         "MahdiFakh2006",
-        "mnkchbt-spec"
+        "MedMoalla",
+        "mnkchbt-spec",
+        "MahdiDhaouadi",
+        "tassnim577"
       ],
       "stars": 0,
       "url": "https://github.com/MahdiFakh2006/Esprit-PI-2A13-2026-AgriNoVa",
@@ -480,13 +524,13 @@
       "owner": "toblerone-repo",
       "contributors": [
         "dorraboussetta",
-        "claude",
-        "MohamedAmineNasri",
-        "nxthoussem",
-        "JamaiMohamed1",
-        "web-flow",
         "d4rine",
-        "eyasaid7"
+        "claude",
+        "nxthoussem",
+        "web-flow",
+        "MohamedAmineNasri",
+        "eyasaid7",
+        "JamaiMohamed1"
       ],
       "stars": 0,
       "url": "https://github.com/toblerone-repo/Esprit-PI-2A6-2026-YallaQuest",
@@ -509,7 +553,10 @@
       "owner": "yaasinejabri-code",
       "contributors": [
         "yaasinejabri-code",
-        "nourelhoudabennaceur"
+        "nourelhoudabennaceur",
+        "sarra931",
+        "adam1595",
+        "nournouri1"
       ],
       "stars": 0,
       "url": "https://github.com/yaasinejabri-code/Esprit-PI-2A9-2027-CivLink",
@@ -1477,6 +1524,7 @@
       "owner": "feryel122",
       "contributors": [
         "feryel122",
+        "youssefdaoud79",
         "AdamElhadj",
         "kenzadhaoui"
       ],
@@ -1488,7 +1536,11 @@
       "name": "Esprit-PIDEV-2A12-2026-WELLUP",
       "owner": "aichatayeb59-glitch",
       "contributors": [
-        "aichatayeb59-glitch"
+        "ysf-mars",
+        "aichatayeb59-glitch",
+        "salsabiltaher17",
+        "chahdbouabid",
+        "hajri-mouheb"
       ],
       "stars": 0,
       "url": "https://github.com/aichatayeb59-glitch/Esprit-PIDEV-2A12-2026-WELLUP",
@@ -1498,7 +1550,8 @@
       "name": "Esprit-PIDEV-2A14-2026-VIE",
       "owner": "imen-louati",
       "contributors": [
-        "imen-louati"
+        "imen-louati",
+        "noureddine2005tn"
       ],
       "stars": 0,
       "url": "https://github.com/imen-louati/Esprit-PIDEV-2A14-2026-VIE",
@@ -1508,6 +1561,7 @@
       "name": "Esprit-PIDEV-2A15-2026-2027-AGREA",
       "owner": "azizgan12",
       "contributors": [
+        "azizadouani",
         "azizgan12"
       ],
       "stars": 0,
@@ -1529,7 +1583,8 @@
       "name": "Esprit-PIDEV-2A15-2027-VitaCalc",
       "owner": "nourekin88-lgtm",
       "contributors": [
-        "nourekin88-lgtm"
+        "nourekin88-lgtm",
+        "jaaferyasmine6-cmyk"
       ],
       "stars": 0,
       "url": "https://github.com/nourekin88-lgtm/Esprit-PIDEV-2A15-2027-VitaCalc",
@@ -1604,7 +1659,7 @@
       ],
       "stars": 0,
       "url": "https://github.com/taz-devp/Esprit-PIDEV-2A3-2026-TUNIQUEST",
-      "created_at": "2026-11-15T15:45:09Z"
+      "created_at": "2026-11-28T11:20:56Z"
     },
     {
       "name": "Esprit-PIDEV-2A33-2025-2026-FreelanceHub",
@@ -1628,7 +1683,8 @@
       "name": "Esprit-PIDEV-2A4--2026-CityFix",
       "owner": "youssefsmeti",
       "contributors": [
-        "youssefsmeti"
+        "youssefsmeti",
+        "rayansomai"
       ],
       "stars": 0,
       "url": "https://github.com/youssefsmeti/Esprit-PIDEV-2A4--2026-CityFix",
@@ -1638,7 +1694,9 @@
       "name": "Esprit-PIDEV-2A8-2026-SkydropMVC",
       "owner": "ACHRAF012006",
       "contributors": [
-        "ACHRAF012006"
+        "islemkraidi",
+        "ACHRAF012006",
+        "Efffing"
       ],
       "stars": 0,
       "url": "https://github.com/ACHRAF012006/Esprit-PIDEV-2A8-2026-SkydropMVC",
@@ -5003,6 +5061,16 @@
       "created_at": "2026-03-31T18:02:47Z"
     },
     {
+      "name": "Esprit-PIWEB-2A1-2026-SmartLiving",
+      "owner": "chaariyasmine50-hash",
+      "contributors": [
+        "chaariyasmine50-hash"
+      ],
+      "stars": 0,
+      "url": "https://github.com/chaariyasmine50-hash/Esprit-PIWEB-2A1-2026-SmartLiving",
+      "created_at": "2026-11-23T19:26:13Z"
+    },
+    {
       "name": "Esprit-PIWEB-2A20-2026-SkillSwap",
       "owner": "chaimalamine",
       "contributors": [
@@ -5029,7 +5097,9 @@
       "name": "Esprit-PIWEB-2A3-2026-TheMediX",
       "owner": "naimbkhaled",
       "contributors": [
+        "GuizaniAbdelmajid",
         "naimbenkhaled",
+        "mezenncib",
         "naimbkhaled"
       ],
       "stars": 1,
@@ -5047,18 +5117,17 @@
       "created_at": "2026-04-14T22:09:03Z"
     },
     {
-      "name": "Esprit-PIWEB-2A6-2026-BloodLink",
-      "owner": "Bacem-Trimech",
+      "name": "Esprit-PIWEB-2A8-2027-Terraq",
+      "owner": "elaa46",
       "contributors": [
-        "Bacem-Trimech",
-        "Aloadingisuppose",
-        "iYedkhlif",
-        "talbi-khalil",
-        "hediabennacer"
+        "Narto7",
+        "elaa46",
+        "rayen20007",
+        "mohamedaliselmi959"
       ],
-      "stars": 2,
-      "url": "https://github.com/Bacem-Trimech/Esprit-PIWEB-2A6-2026-BloodLink",
-      "created_at": "2026-11-21T22:35:09Z"
+      "stars": 1,
+      "url": "https://github.com/elaa46/Esprit-PIWEB-2A8-2027-Terraq",
+      "created_at": "2026-11-29T20:10:36Z"
     },
     {
       "name": "Esprit-PIWEB-4TWIN7-2026-AI-Web-Platform-for-Oral-Assessment",
@@ -5164,8 +5233,8 @@
       "name": "Esprit-PIweb-2A5-2027-Aquintiq",
       "owner": "yousssefbenounaissa",
       "contributors": [
-        "yousssefbenounaissa",
-        "AH9689"
+        "AH9689",
+        "yousssefbenounaissa"
       ],
       "stars": 0,
       "url": "https://github.com/yousssefbenounaissa/Esprit-PIweb-2A5-2027-Aquintiq",
@@ -5321,8 +5390,8 @@
       "owner": "TheLime1",
       "contributors": [
         "github-actions[bot]",
-        "ayarii",
         "TheLime1",
+        "ayarii",
         "Copilot"
       ],
       "stars": 4,
